@@ -1,0 +1,6 @@
+@PersonService.Api_HostAddress = http://localhost:5264
+
+GET {{PersonService.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

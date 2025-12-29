@@ -1,0 +1,13 @@
+
+### محتوا (حتماً این‌ها را اضافه کن):
+
+```gitignore
+## Visual Studio
+.vs/
+bin/
+obj/
+
+## SQLite
+*.db
+*.db-shm
+*.db-wal
